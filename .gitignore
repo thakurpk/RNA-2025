@@ -1,0 +1,6 @@
+.Rhistory
+.RData
+.RcommandHistory
+*.log
+*.gz
+.DS_Store
